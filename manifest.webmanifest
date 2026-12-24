@@ -1,0 +1,11 @@
+{
+  "name": "IMAN TV - ایمان فیلم",
+  "short_name": "IMAN TV",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080706",
+  "theme_color": "#080706",
+  "icons": []
+}
